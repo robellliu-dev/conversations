@@ -215,3 +215,10 @@ Conversations is built on top of [Django Rest Framework](https://www.django-rest
 <p align="center">
   <img src="/docs/assets/europe_opensource.png" width="50%"/>
 </p>
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-31
